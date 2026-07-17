@@ -457,7 +457,7 @@
 //}
 
 // Check array is sorted or not
-package JAVA_4_Week_Plan;
+//package JAVA_4_Week_Plan;
 //public class Week2 {
 //    public static void main(String[] args) {
 //        int []arr = {2,3,4,5,6,6,8,9};

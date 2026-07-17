@@ -160,15 +160,3 @@ package JAVA_4_Week_Plan;
 //        }
 //    }
 //}
-
-
-
-public class Week3{
-    public void profession(){
-        System.out.println("Hello Patyala");
-    }
-}
-
-
-
-
